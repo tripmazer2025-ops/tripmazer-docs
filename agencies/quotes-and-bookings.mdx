@@ -135,8 +135,8 @@ They're printed where a paper document is signed: *For* your agency, the signatu
 
 From an accepted quote, choose **Make a booking**. Half an hour after you add it, the customer gets **You're booked** with their trip page, as the **Trip companion** job says. A booking holds:
 
-- **What's booked:** each stay, transfer, flight or activity, with its supplier, your cost and its confirmation number. These make up the customer's **voucher**, which shows no prices. The voucher also lists the flights from the quote, with their PNRs.
-- **Payments:** money in from the customer, out to suppliers, and **Refunds** given back to the customer. The first payment in moves the lead to **Paid**. A refund comes off what was received.
+- **What's booked:** each stay, transfer, flight or activity, with its supplier, your cost and its confirmation number. These make up the customer's **voucher**, which shows no prices. The voucher also lists the flights from the quote and from any ticket on the booking, with their PNRs.
+- **Payments:** money in from the customer, out to suppliers, and **Refunds** given back to the customer. The first payment in moves the lead to **Paid**. A refund comes off what was received. The receipt icon beside a payment in makes a numbered **receipt** (like **RCPT/26-27/0001**) with the amount in words and what's still to pay; it keeps its number every time you make it again.
 - **Balance due by:** when the rest is due. Leave it empty to use the days before travel set in **Settings → Company → How customers pay you**. With **Balance reminders** on in **Jobs**, the customer is reminded a week before and on the day.
 - **The margin:** what the customer pays, less your costs. With a default markup set in **Your assistant → Prices**, the booking suggests what the customer pays from its costs, and **Use** fills it in.
 - **Travellers & visas**, the customer's **trip page**, and **Files** for tickets, visas and insurance. See [Passports and trip pages](/agencies/passports-and-trip-pages).
@@ -144,6 +144,29 @@ From an accepted quote, choose **Make a booking**. Half an hour after you add it
 Bookings you already keep in a spreadsheet can come across with **Import**. See [Bring your customers and bookings across](/agencies/team-and-customers#bring-your-customers-and-bookings-across).
 
 Use **Voucher**, **Copy voucher link** or **Voucher PDF** to share the voucher. The PDF carries your branding and every confirmation number, without prices. Add an item's supplier and use **Ask … to confirm** to have the supplier send the confirmation number themselves. See [Suppliers](/agencies/suppliers).
+
+### Read the supplier's confirmation
+
+Instead of typing a booking in, drop in what the supplier sent: the hotel's voucher, the airline's e-ticket or a wholesaler's booking with several pieces. A PDF or a photo works, or paste the email.
+
+- On a booking, choose **Read a confirmation** on the **Trip** tab.
+- On a new booking, choose **Start from the supplier's confirmation**. The trip, customer, travellers and dates fill in from it.
+
+Each stay, flight and transfer found is listed with its dates and its confirmation number or PNR; a ticket also lists its passengers and e-ticket numbers. Untick anything you don't want and check **Your cost**: the price on the document is filled in when it's in the booking's currency, since it's usually what you pay. Nothing goes on the booking until you choose **Add**, and the file can go into **Files** with it. A piece that's already on the booking starts unticked.
+
+A ticket read this way puts its flights on the voucher and gets the same flight updates as a quote's flights.
+
+### A document for each piece
+
+An item's **⋯** menu makes a PDF in your branding, without prices:
+
+- **Hotel voucher** for a stay: check-in and check-out, nights, room, meals, guests and the hotel's confirmation number, for the front desk.
+- **E-ticket** for a flight read from a ticket: each passenger with their e-ticket number, and every flight with its times, baggage and PNR.
+- **Transfer voucher** for a transfer: the pickup time, where from and to, the guest and their phone, the vehicle, the driver, and the flight it meets.
+
+**Edit** in the same menu changes an item, including a stay's room and meals and a transfer's pickup, vehicle and driver.
+
+**Share → Welcome board** makes the sign a driver holds at arrivals: the guest's name as large as it fits across an A4 page, a line under it such as *Welcome to Dubai*, and your logo.
 
 ## Invoices
 
@@ -161,6 +184,10 @@ For each invoice:
 Invoices are numbered in order through the financial year, like **INV/26-27/0001**, and can't be edited once made. An owner or admin can cancel one; it stays on record marked cancelled, and its number isn't used again. **Open** shows the invoice, ready to save as a PDF. **Link** copies a link for the customer.
 
 TripMazer prepares the invoice; the rate, SAC and place of supply are yours to decide. Check them with your accountant.
+
+### Proforma invoices
+
+Choose **Proforma** beside **Make an invoice** to give the customer a proforma to pay against first. It shows the tax the invoice will carry, but it isn't a tax invoice: proformas are numbered in their own series, like **PI/26-27/0001**, so your invoice numbers stay unbroken, and they stay out of Tally and Zoho Books. Once it's paid, **Make the invoice** on the proforma makes the tax invoice with the same lines and links the two.
 
 ### Export to Tally
 
