@@ -1,13 +1,13 @@
 ---
 title: "Memories"
-description: "Your trip's album, journal, story and reel, tagged with the people in them, plus your stamps and travel stats."
+description: "Your trip's album, journal, story and reel, tagged with the people in them, plus Trip Wrapped, Year Wrapped, your stamps and travel stats."
 icon: "camera-retro"
 ---
 
 import { Prompt } from "/snippets/prompt.jsx";
 import { AppShot } from "/snippets/app-shot.jsx";
 
-Every trip has **Memories**, opened from its Trip Home. [tripmazer.com/memories](https://tripmazer.com/memories) brings together all your trips, with **On this day** and your **Year in Travel**.
+Every trip has **Memories**, opened from its Trip Home. [tripmazer.com/memories](https://tripmazer.com/memories) brings together all your trips, with **On this day**, your **Year in Travel** and, in December and January, your **Year Wrapped**.
 
 ## What's in a trip's memories
 
@@ -41,7 +41,7 @@ The itinerary only counts where something confirms you actually went. If there's
 
 **Check-in questions**: during a trip, Mazer asks about your day around 9 PM. Answer by typing or with a voice note, on WhatsApp, Telegram or the trip page. Voice clips stay private.
 
-Saved days appear in **Memories → Story** and in **Trip Wrapped**.
+Saved days appear in **Memories → Story**.
 
 ## Story Reel
 
@@ -55,6 +55,53 @@ Every plan includes Story Reels (Free 1 a month, Pro 5, Elite 18). One is made a
 - **Group trips** can have an opt-in shared album, with **Leave me out** for anyone who'd rather not be in it, and a group film.
 
 For beat-cut reels with music, captions and voiceover, see [Mazer Cuts](/features/mazer-cuts-and-creative).
+
+## Trip Wrapped
+
+When a trip ends, its Trip Home shows **Open Trip Wrapped** (it's also under **More → Trip Wrapped**). It plays the trip back as a story, made from your own photos, food log, plan and spending.
+
+- **Tap** the right side for the next slide and the left side to go back. **Hold** to pause, or **swipe** to skip.
+- Some slides wait for you: guess how far you walked, hold the shutter to count your photos, tap to reveal your top dishes, pull the receipt out of the printer, tilt and flip your traveller card.
+- Each slide uses a different photo, so nothing repeats until a trip runs out of photos.
+
+What you see depends on what the trip has. A slide with nothing to show is skipped:
+
+| Slide | Comes from |
+|---|---|
+| Your first photo of the trip, and the time you took it | Your photos |
+| How far you walked, steps, climb and your longest day | **Trip in numbers** in the Android app (**Settings → Privacy & Data**) |
+| Your photo count, favourites and who's in the most of them | Your photos and the people you've tagged |
+| Your golden hour: when in the day you took the most photos | Your photos' times |
+| Your route, with the places you photographed and on which days | Your photos' locations |
+| Your top dishes | Food Passport |
+| Your busiest and calmest days | Your itinerary, or your photos when there's no plan |
+| The receipt: what you spent by category, per day, and against your budget | Your expenses. Ones in other currencies are converted into the trip's currency at today's rate. On group trips it's your share. |
+| Your traveller type, as a card you can flip to see why | All of the above |
+| Crew awards on group trips: most photos, in the most photos, most dishes, kept the books | Everyone's counts, never their photos. Faces come from the people you've tagged in your own photos. |
+| If this trip were a film: a title and a line Mazer writes from the trip's facts | Your photos, food log and trip story. It's written once and kept until the trip changes. |
+
+The last slide makes a poster to share, and links to your **Story Reel**.
+
+**Music**: Wrapped plays your trip's Story Reel soundtrack, or the song Mazer made for the trip, or a track from TripMazer's music library that suits the trip. It starts as Wrapped opens. Some browsers hold sound back until you tap; you'll see **Tap for sound**. Mute is remembered.
+
+On Telegram and WhatsApp, `/wrapped` sends a short summary and a link to play it.
+
+<Prompt text="Open Trip Wrapped for my [Bali] trip." />
+
+## Year Wrapped
+
+Your year in travel as one story, at [tripmazer.com/wrapped/2026](https://tripmazer.com/wrapped/2026) (any year with trips works). In December and January it's on [Memories](https://tripmazer.com/memories) and at the end of each Trip Wrapped.
+
+- **Stamp your passport**: tap the page to stamp each country you visited abroad, in order. Your home country doesn't get a stamp.
+- **Days away**: every day of the year, with the ones you were travelling lit up by trip.
+- **In the air**: how far you flew, as a share of the way round the Earth, with flights, hours and delays.
+- **Photo quiz**: guess which trip filled your camera roll.
+- **Top places**, **steps** on your trips, and a **time machine** with your first and latest photo of the year side by side.
+- **How you changed**: your traveller type trip by trip, and the one that sums up your year.
+- **If [year] were a film**: Mazer's title and line for the whole year.
+- A poster to share, and **Plan [next year]**, which opens a chat with Mazer about where to go next.
+
+<Prompt text="Show me my [2026] Wrapped." />
 
 ## People in your photos
 
@@ -72,6 +119,6 @@ An edited copy of a photo can carry the wrong date. On group trips, it's placed 
 
 - **Passport** ([tripmazer.com/profile/passport](https://tripmazer.com/profile/passport)): your stamp book, with visits per country, seals, XP history and a share card.
 - **Travel Story** ([tripmazer.com/profile/stats](https://tripmazer.com/profile/stats)): your lifetime travel stats.
-- **Trip Wrapped**: shareable recap cards for one trip. On Telegram, use `/wrapped`.
+- **Trip Wrapped** and **Year Wrapped**: [see above](#trip-wrapped).
 
 <Prompt text="Show me my travel stats." />
