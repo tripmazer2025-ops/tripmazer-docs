@@ -1,6 +1,6 @@
 ---
 title: "Passports and trip pages"
-description: "Check every traveller's passport and visa against the destination's rules, let customers add their own details, give each booking a trip page with the plan, confirmations and your assistant, and give each customer one page with all their trips."
+description: "Check every traveller's passport and visa against the destination's rules, track each visa application from documents to decision, let customers add their own details, give each booking a trip page with the plan, confirmations and your assistant, and give each customer one page with all their trips."
 icon: "passport"
 ---
 
@@ -15,7 +15,22 @@ Each booking has a **Travellers & visas** section. For every traveller, it shows
 
 Each visa fact names its source. Official government rules come first, with the date they were checked. Otherwise the check uses a community passport dataset, marked "confirm with the embassy". Always confirm before your customer travels.
 
-Set the destination country on the booking. Until you do, the check uses the country in the trip's name. Record each traveller's visa as not needed, needed, applied or granted; **granted** clears the warning.
+Set the destination country on the booking. Until you do, the check uses the country in the trip's name.
+
+## Visa applications
+
+Under each traveller, the visa line shows where their application is and what's next. Its button moves it on a step: **Needs a visa**, **Start collecting documents**, **Appointment booked**, **Mark submitted**, then **Granted** or **Refused**. **Not needed** records that they need none. An application under way turns the visa warning into a note, and **Granted** clears it.
+
+Open the visa line for the details. Changes save as you make them.
+
+- **Documents**: a checklist to tick as papers come in. Starting the documents fills in the usual list for a tourist visa, which you can change. A Schengen visa's list includes travel insurance with at least €30,000 cover. **Ask for the missing** opens WhatsApp with a message listing what's still to come.
+- **Appointment**: the date, time and place, like VFS Kochi.
+- **Submitted**: the date, the application or VFS reference, and when the decision is expected.
+- **Decision**: when it was granted or refused, and how long the visa is valid.
+
+**Visas**, in the console's menu, lists every application across your bookings: **Needs you now**, **This week** and **On track**, then the ones decided. A row says what's next: an appointment tomorrow, a decision that was due and needs chasing, documents still to come with the trip close, or a visa that ends before the trip does. Open a row to work on the application there. **Not checked yet** lists travellers leaving in the next 60 days whose visa nobody has looked at, with **Needs a visa** and **Not needed** on each.
+
+The customer's passport page shows their appointment and the documents you still need from them. The morning brief lists visas that need someone today or this week. You can also tell the copilot, like *"Anu's visa went in today, reference FRA-22831, decision by 20 Dec"*, and confirm the change it proposes.
 
 ## Let customers add their own details
 

@@ -1,6 +1,6 @@
 ---
 title: "Suppliers"
-description: "Keep your hotels, drivers and guides with their rates, see what you owe each one and when it's due, ask them for availability or a booking confirmation by email, and have their answers land in your console."
+description: "Keep your hotels, drivers and guides with their rates and hotels' contracted rates by season, see what you owe each one and when it's due, ask them for availability or a booking confirmation by email, and have their answers land in your console."
 icon: "handshake"
 ---
 
@@ -9,6 +9,19 @@ import { AppShot } from "/snippets/app-shot.jsx";
 ## Your suppliers and their rates
 
 In **Suppliers**, add the hotels, transport, guides and activity operators you book, with a contact, an email and what they charge you. A rate you save comes up as you type a line in the quote editor, and under **Add a supplier rate**. It comes in as your cost, priced with your default markup and converted into the quote's currency if it's in another. See [Quotes](/agencies/quotes-and-bookings#prices-per-traveller-and-your-costs).
+
+## Contract rates
+
+A hotel's details have **Contract rates**: what the hotel agreed to charge you, by season, room type and meal plan.
+
+- **Seasons** have a name and their dates; a season can have several date ranges, like Shoulder in November and again from mid-January. A season can ask for a minimum number of nights. Where two seasons overlap, the shorter one wins, so a Christmas week inside Peak is priced at Christmas rates.
+- **Room types** and **meal plans**: room only (EP), breakfast (CP), half board (MAP), full board (AP) and all inclusive.
+- **Prices** are per room per night for two adults sharing, for each room, meal plan and season. Turn on **Prices for one adult in a room** when the hotel charges less for one; otherwise one adult pays the price for two. An **extra adult**, a **child with a bed** and a **child without a bed** are per person per night, for each meal plan and season. **Copy prices from…** starts a season from another's.
+- **Who counts as a child** and **Notes** keep the contract's own words: child ages, taxes, gala dinners, cancellation.
+
+**Read the hotel's contract** fills all of this in from a PDF or a photo of the rate sheet. Check every season's dates and each price against the contract before you save.
+
+A contract that ends within 30 days, or has ended, shows its end date in amber in your list of suppliers. To price a stay from a contract, use **Hotel contract** in a quote. See [Quotes](/agencies/quotes-and-bookings#prices-from-a-hotel-contract).
 
 ## What you owe suppliers
 
