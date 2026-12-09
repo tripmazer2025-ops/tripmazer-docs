@@ -1,6 +1,6 @@
 ---
 title: "Connected apps"
-description: "Connect Google, Notion, Canva, Todoist and more, or bring your own MCP server, and let Mazer work in them with your approval."
+description: "Connect Google, Notion, Canva, Todoist and hundreds more apps, or bring your own MCP server, and let Mazer work in them with your approval."
 icon: "plug"
 ---
 
@@ -52,6 +52,26 @@ Publishing and deleting posts always go through their own step-by-step confirmat
 <Prompt text="Find my [IndiGo] confirmation and add the flight to my calendar." />
 
 <Prompt text="Export the [Bali] budget to a new Google Sheet." />
+
+## Connect another app
+
+On **Pro** and **Elite**, Mazer can connect hundreds more apps, such as Trello, Strava, HubSpot, Asana, Dropbox or YNAB. Ask in chat, or go to **Settings → Integrations → More apps** and choose **Connect an app**.
+
+<Steps>
+  <Step title="Ask for the app">
+    Say "connect my Trello". Mazer tells you what it could read and change there, and gives you a sign-in link.
+  </Step>
+  <Step title="Sign in">
+    You sign in with the app itself, and Mazer never sees your password. On Telegram or WhatsApp, Mazer messages you once it's connected.
+  </Step>
+  <Step title="Use it">
+    Ask for what you need. The first read asks you once; every change asks each time.
+  </Step>
+</Steps>
+
+These apps work through a general connector, so they're less polished than the apps above: approvals show the raw request, and changes can't be undone from Mazer. Payment and accounting apps are read-only. If an app needs its own key or setup, Mazer says so and nothing is connected.
+
+<Prompt text="Connect my [Trello]." />
 
 ## Bring your own MCP server
 
