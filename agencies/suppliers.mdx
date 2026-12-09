@@ -1,6 +1,6 @@
 ---
 title: "Suppliers"
-description: "Keep your hotels, drivers and guides with their rates, ask them for availability or a booking confirmation by email, and have their answers land in your console."
+description: "Keep your hotels, drivers and guides with their rates, see what you owe each one and when it's due, ask them for availability or a booking confirmation by email, and have their answers land in your console."
 icon: "handshake"
 ---
 
@@ -9,6 +9,23 @@ import { AppShot } from "/snippets/app-shot.jsx";
 ## Your suppliers and their rates
 
 In **Suppliers**, add the hotels, transport, guides and activity operators you book, with a contact, an email and what they charge you. A rate you save comes up as you type a line in the quote editor, and under **Add a supplier rate**. It comes in as your cost, priced with your default markup and converted into the quote's currency if it's in another. See [Quotes](/agencies/quotes-and-bookings#prices-per-traveller-and-your-costs).
+
+## What you owe suppliers
+
+**Suppliers → To pay** shows what you owe each supplier: the cost of every piece of a booking that names them, less what you've paid them on that booking. At the top are three totals: **Late**, the **Next 7 days** and **Later**.
+
+- **By supplier** lists each supplier with what you owe and the next date it's due. Open one to see its bookings, and use **Pay** on a booking, or **Pay** for the total, which records the same date, method and reference against each booking.
+- **By date** lists every booking's payment in order of when it's due.
+- Pieces with a cost but no supplier named are listed together at the end. Name their supplier in the booking.
+- **Paid in full, last 60 days** lists what you've settled lately.
+
+Paying here records the payment on the booking, as **To a supplier** on its **Payments** tab. It doesn't send money.
+
+### When a payment is due
+
+In a supplier's details, **When you pay them** sets the due date for every booking with them: on the day the service starts, 7, 15, 30 or 45 days before it, or 7, 15 or 30 days after it ends. A piece of a booking can have its own date in **Pay them by**. With neither, it's due the day the service starts.
+
+When a payment is late or due within three days, the morning brief says so, and Home shows what's late and due this week. See [The assistant's jobs](/agencies/assistant-jobs).
 
 ## Ask suppliers
 
