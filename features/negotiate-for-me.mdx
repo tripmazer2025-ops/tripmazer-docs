@@ -5,6 +5,7 @@ icon: "handshake"
 ---
 
 import { AppShot } from "/snippets/app-shot.jsx";
+import { Prompt } from "/snippets/prompt.jsx";
 
 <Info>Negotiate for Me is on **Mazer Elite**, on the web at [tripmazer.com/tools/negotiate](https://tripmazer.com/tools/negotiate).</Info>
 
@@ -30,8 +31,35 @@ Negotiate for Me turns a hotel or airline booking into a **case** with a clear g
 </Steps>
 
 <Note>
-  Cases live on the Negotiate for Me page. Mazer in chat can't see them or their replies, so check the page for the latest.
+  Cases you open on this page stay here: Mazer in chat can't see them or their replies, so check the page for the latest. Cases you open in chat (below) show here too, and Mazer can tell you how they're going.
 </Note>
+
+## Cases Mazer handles for you
+
+For a problem with any company, such as a warranty claim, a refund or a wrong charge, ask Mazer in chat to open a case and see it through. Cases are on **Mazer Elite**.
+
+<Prompt text="My [pool heater] stopped working after [8 months]. Model [HP21104T], bought [12 April]. Open a case for a warranty replacement." />
+
+<Steps>
+  <Step title="Open the case">
+    Tell Mazer the company, the problem and what you want. Add the model, serial or order number and purchase date if you have them.
+  </Step>
+  <Step title="Mazer calls them">
+    Ask Mazer to call their support line and approve the call. Mazer gets through phone menus, waits on hold for up to 20 minutes, explains the problem and asks for a reference number.
+  </Step>
+  <Step title="Get the report">
+    You hear who Mazer spoke to, the reference number and what happens next.
+  </Step>
+  <Step title="Mazer watches for their email">
+    With Gmail connected, Mazer looks for the company's email and tells you in the same chat when it arrives, then drafts your answer for you to approve. If they go quiet for 2 days, Mazer offers to call again or send a nudge.
+  </Step>
+</Steps>
+
+Every call and every email needs your OK. Mazer says it's an AI assistant on every call, and it never pays, agrees to a charge or accepts an offer for you: it passes offers on to you.
+
+<Prompt text="How's my claim with [Hayward] going?" />
+
+<Prompt text="Close the case, they refunded [₹4,500]." />
 
 ## Related
 
