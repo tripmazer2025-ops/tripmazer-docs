@@ -41,6 +41,18 @@ More jobs join as they go live.
 
 Every job tool, and `job_status`, answers in one shape: `{ "job_id", "kind", "status", "result", "error" }`. `status` is `queued` or `running` (check again with `job_status` in a minute), `succeeded` (`result` holds what the job made) or `failed` (`error` says why, and nothing was charged). Live jobs also carry what was `charged`.
 
+## Before an agent runs these
+
+- **Start with a test key.** Test jobs return samples or simulated trips and never charge, so an agent can learn the tools for free. A live key runs real jobs against your credit.
+- **Set a daily spend cap.** Give a live key a [daily spend cap](/api/credit#daily-spend-caps) before an agent uses it; a sign-in sets its own daily limit. Past the cap, new jobs get `402 daily_cap_reached` until midnight UTC.
+- **Limits.** Each key may send up to 120 requests a minute, and each request body must stay under 64 KB.
+- **Three tools act in the real world:**
+  - `call_business` places a real phone call to a business, charged by the minute for answered calls. A test key never dials: it returns a sample call.
+  - `check_on_me` messages real people, once each has opted in. It runs for real on test keys too, with the messages marked as a test.
+  - `watch_trip` watches a traveller's flights until they land and, if you ask, emails the traveller about changes.
+
+  The server marks these three as actions that can't be undone, so most apps ask you before running one.
+
 ## Connect
 
 <Tabs>
