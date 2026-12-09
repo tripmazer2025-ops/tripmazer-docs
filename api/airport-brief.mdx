@@ -9,15 +9,19 @@ Airport brief lists an airport's lounges and says, for each, whether the travell
 ```bash
 curl -X POST "$BASE/v1/jobs?wait=30" \
   -H "Authorization: Bearer $TRIPMAZER_KEY" -H "Content-Type: application/json" \
-  -d '{ "kind": "airport_brief", "input": { "airport": "BLR", "cards": ["Axis Magnus", "HDFC Infinia"], "side": "domestic" } }'
+  -d '{ "kind": "airport_brief", "input": { "airport": "BLR", "cards": ["Axis Magnus", "HDFC Infinia"], "direction": "departures", "flight_type": "domestic" } }'
 ```
 
 | Input | |
 | --- | --- |
 | `airport` | IATA code |
 | `cards` | Up to 10 cards as people name them ("Axis Magnus", "Priority Pass"); none is fine |
-| `terminal`, `side` | Optional: `departures`, `arrivals`, `domestic` or `international` |
+| `terminal` | Optional, like `2`, `T3` or `Terminal 1B`; its lounges come first |
+| `direction` | Optional: `departures` or `arrivals`. Card lounge benefits cover departures |
+| `flight_type` | Optional: `domestic` or `international`. Lounges on the other side come back as **other side** |
 
-The result has the airport, the cards it recognised (and any it didn't, with what they might be), up to 12 lounges with their verdict, the terminal or `area` when the name or address says, the card that opens them, visits and spend rules, and terminals with gates and essentials where we hold the map.
+The older one-field `side` (`departures`, `arrivals`, `domestic` or `international`) still works and fills in whichever of the two it names.
+
+The result has the airport, your `query` (terminal, direction and flight type), the cards it recognised (and any it didn't, with what they might be), up to 12 lounges with their verdict, the terminal or `area` when the name or address says, the card that opens them, visits and spend rules, and terminals with gates and essentials where we hold the map.
 
 <Note>Card names are matched exactly to a bank's product; a card we don't hold the terms for comes back in `cards.unmatched` rather than as a guess.</Note>

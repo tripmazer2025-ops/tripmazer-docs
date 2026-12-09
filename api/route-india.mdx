@@ -19,6 +19,6 @@ curl -X POST "$BASE/v1/jobs?wait=30" \
 | `adults` | 1 to 9 (default 1) |
 | `from_airport`, `to_airport` | Optional IATA codes, for a city with more than one airport |
 
-The result has `picks` (`fastest`, `cheapest`, `overnight`, each a full option or `null`), `trains`, `buses` and `flights` (top 5 each), `links` to book on IRCTC and redBus, and `sources` saying which source answered. Each option has its mode, name or number, from and to, local departure and arrival times, duration, changes, the price per adult as listed, and a booking link where there is one. Fastest counts flying time only; allow time for the airport.
+The result has `picks` (`fastest`, `cheapest`, `overnight`, each `null` or a short summary with its `list` and `index` in `trains`, `buses` or `flights`, or `index: null` when it ranked below the ones listed), `trains`, `buses` and `flights` (top 5 each), `links` to book on IRCTC and redBus, and `sources` saying which source answered. Each option has its mode, name or number, from and to, local departure and arrival times, duration, changes, the price per adult as listed, and a `book_url`: IRCTC for trains, FlixBus for buses, and a Google Flights search for the route and day for flights. Fastest counts flying time only; allow time for the airport.
 
 <Note>Train seats aren't checked and nothing is booked: Route shows what runs and what it costs. Prices are what each source lists at the time.</Note>

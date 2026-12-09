@@ -17,7 +17,9 @@ curl -X POST "$BASE/v1/jobs?wait=40" \
 | Input | |
 | --- | --- |
 | `city` or `lat` + `lng` | Where the day is |
-| `date` | `YYYY-MM-DD`, within the next 7 days (the forecast's reach) |
+| `date` | `YYYY-MM-DD`, the place's local date: today up to 7 days ahead (the forecast's reach) |
 | `stops` | 1 to 15: `name`, optional `time` (`HH:MM` local), `duration_minutes`, `category`, `booked`, `lat`/`lng` |
 
-The result has the `risk` (`low`, `watch` or `act`, with its kind and reasons, the affected stops and the clear hours), the `strategy` (`none`, `retime`, `replace` or `mixed`), each `change` (`moved_time`, `replaced`, `check_booking` or `no_alternative`, with the replacement place), the stops left as they were, and the hourly forecast. A plan is built for `watch` (one stop or part of the day) and `act` (much of the day). With nothing to fear, the strategy is `none` and the plan stands. Send each stop's `lat` and `lng` when you have them: without them, indoor places are searched near the city's centre.
+The result has the `risk` (`low`, `watch` or `act`, with its kind and reasons, the affected stops and the clear hours), the `strategy` (`none`, `retime`, `replace` or `mixed`), each `change` (`moved_time`, `replaced`, `check_booking` or `no_alternative`, with the replacement place), the stops left as they were, and the hourly forecast for the hours around the stops (an hour either side, as planned and after Plan B; 06:00 to 22:00 when no stop has a time). A plan is built for `watch` (one stop or part of the day) and `act` (much of the day). With nothing to fear, the strategy is `none` and the plan stands. Send each stop's `lat` and `lng` when you have them: without them, indoor places are searched near the city's centre.
+
+With a test key, Plan B runs for real on your place and stops: the city is found on the map with its time zone, and the risk and the plan are worked out as on a live key. Only the weather (rain from 11:00 to 16:00) and the indoor places (named "Sample") are made up, so you can see a stop moved to a clear hour and another swapped.
