@@ -63,6 +63,7 @@
           {
             "group": "Plan",
             "pages": [
+              "features/home",
               "features/itineraries",
               "features/explore-and-inspiration"
             ]
