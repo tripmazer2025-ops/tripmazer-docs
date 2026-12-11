@@ -39,7 +39,7 @@ Mazer Makes is for apps TripMazer doesn't already have. A dive log, a recipe box
 An app can use the apps you've connected to Mazer: Gmail, Outlook, Google Calendar, Drive, Docs, Sheets, Notion, Todoist and YouTube, and any app you added with **Connect any app**. A planner can show your Todoist tasks, a book club can add its meeting to your calendar, a trip notes app can read a Notion page.
 
 - **Reading:** the first time an app wants to read from one of your apps, it asks: **Allow** or **Don't allow**.
-- **Changes:** anything that sends, adds or changes something (an email, an event, a task) shows what it will do and waits for **Approve**. Nothing happens if you say **Not now**.
+- **Changes:** anything that sends, adds or changes something (an email, a draft in Gmail, an event, a task) shows what it will do and waits for **Approve**. Nothing happens if you say **Not now**.
 - **As you:** an app shared with you uses your own connections, never the maker's.
 - **Not connected yet:** the app shows a button to connect it in **Settings → Integrations**.
 
@@ -50,6 +50,10 @@ An app can use the apps you've connected to Mazer: Gmail, Outlook, Google Calend
 An app can message you on a schedule, even when it's closed: a reminder to read the meter on the 1st, the vaccines coming due this week, or a short Monday note summing up last week. The first time you open an app that offers messages, it asks: **Turn on** or **Not now**. Change them any time in **⋯ → Messages**, where you can also set your own time.
 
 Messages come on Telegram or WhatsApp if you use Mazer there, otherwise as a notification that opens the app. Messages about things coming due stay quiet when nothing is due.
+
+A scheduled message can also use your connected apps. It reads one only after you've allowed the app to use it, and anything it wants to change, like adding this week's watering to Todoist, waits for you: the message says a change is waiting, and the next time you open the app it asks you to **Approve** each one. Waiting changes expire after two days.
+
+<Prompt text="Build me a plant care app that every Monday proposes a Todoist task for each plant that needs water that week." />
 
 ## Adding to your apps from chat
 
@@ -81,7 +85,11 @@ Someone who opens your link can tap **Make your own copy** to get the app in the
 
 Mazer Makes also shows **Apps people made**: shared apps you can open and try before making your own copy.
 
-Every shared app has a **Report this app** link. A report turns the link off straight away and tells the maker, who can check the app and turn it back on.
+Every shared app has a **Report this app** link.
+
+## Removing an app
+
+**⋯ → Remove app** takes it out of Mazer Makes and stops its messages. 30 days later it's deleted for good, with its entries, photos and files. A report turns the link off straight away and tells the maker, who can check the app and turn it back on.
 
 ## Changing an app
 
