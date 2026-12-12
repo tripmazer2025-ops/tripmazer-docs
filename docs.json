@@ -106,6 +106,7 @@
               "features/life-admin",
               "features/mazer-makes",
               "features/files-research-and-browsing",
+              "features/paying-on-websites",
               "features/connected-apps"
             ]
           }

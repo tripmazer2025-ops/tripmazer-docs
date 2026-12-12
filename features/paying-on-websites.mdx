@@ -1,0 +1,65 @@
+---
+title: "Paying on websites"
+description: "Let Mazer finish a purchase on a website with the card that site already has saved, after you approve the exact total."
+icon: "credit-card"
+---
+
+import { Prompt } from "/snippets/prompt.jsx";
+
+<Info>Paying on websites is on **Mazer Elite**. It's off until you turn it on in **Settings → Agentic Pay**.</Info>
+
+Ask Mazer to buy something on a website, and it does the clicking for you: it finds the page, fills in the amount or picks the option, and gets the checkout ready. Then it stops and asks you once, with the exact total. Nothing is paid until you tap **Pay**.
+
+<Prompt text="Add [$5] of credits to my [OpenRouter] account and pay with my saved card." />
+
+<Prompt text="Top up my [prepaid metro card] on [the operator's site] with [₹500]." />
+
+## Turn it on
+
+1. Open **Settings → Agentic Pay**.
+2. Turn on **Let Mazer pay on websites**.
+3. Check your limits: **Most for one purchase** and **Most in a day**.
+
+| Limit | Starts at | Can go up to |
+| --- | --- | --- |
+| Most for one purchase | ₹5,000 | ₹50,000 |
+| Most in a day | ₹10,000 | ₹1,00,000 |
+
+Totals in other currencies are converted to rupees to check your limits. **Agentic Pay's pause** stops all paying on websites at once.
+
+## Before you start
+
+Mazer pays with what the website already has saved for you, such as a card stored in your account there. So:
+
+- **Be signed in to the site.** If Mazer reaches a sign-in page, it sends you a private link to sign in on the live page yourself. Mazer never sees what you type. Your sign-in is kept encrypted in **Settings → Connected Websites** for next time.
+- **Have a payment method saved on the site.** If the checkout asks for a card number, Mazer hands the page to you instead of typing it.
+
+## How a purchase goes
+
+1. **Mazer gets the checkout ready.** It moves through the site's steps (the menu, the cart, the amount you asked for) without paying.
+2. **You get one approval card**, on the task's card on the web or as a message on Telegram and WhatsApp, with a **Pay [total]** button and a **Don't buy** button. It shows:
+   - the site and what you're buying
+   - the **total**, as the site shows it, including any fees
+   - the payment method, such as your saved Visa
+   - a warning if it starts a subscription that renews
+3. **You tap Pay.** If you don't answer within 30 minutes, the card ends with nothing paid.
+4. **Mazer checks, then pays once.** It opens the checkout again and presses the site's pay button only if the site, total, currency and payment method are still exactly what you approved. If anything changed, nothing is paid and you get a new card with the checkout as it is now.
+5. **You get the result.** Mazer tells you the order or confirmation it sees.
+
+## When your bank or UPI needs you
+
+- **A one-time code or bank check.** If your bank asks for a code after Pay, Mazer sends you a link to the live page and you enter the code yourself. Mazer then watches for up to 10 minutes to tell you whether the order went through.
+- **UPI.** If the site shows a QR code or sends a request to your UPI app, Mazer sends you the QR (on WhatsApp, as a link to it). You pay in your UPI app, and Mazer watches for up to 10 minutes for the order.
+
+## What Mazer never does
+
+- Type card numbers, CVV, one-time codes, passwords or ID numbers.
+- Press a pay, buy or purchase button without your approval of that exact total.
+- Pay more than your limits. If a total is over a limit, Mazer asks you to raise it or pay on the site yourself.
+- Pay on Amazon. There, Mazer gets your cart ready and you check out yourself.
+
+If a page ever says a payment went through when you hadn't approved one, Mazer stops straight away and tells you to check your account, so nothing is paid twice.
+
+## Related
+
+- [Files, research and browsing](/features/files-research-and-browsing): background web tasks, forms and signing in on the live page.
