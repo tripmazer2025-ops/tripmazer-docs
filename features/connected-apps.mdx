@@ -39,24 +39,48 @@ Both are scanned for bookings like Gmail, and for bank alerts and refunds if you
 
 ## Inbox nudges
 
-With Gmail connected, Mazer can read each new email and, when one needs something from you, offer to handle it. Mazer offers to:
+With Gmail or Outlook connected, Mazer reads each new email and, when one needs something from you, does the work first and then asks where to put it. For an interview it writes a prep page; for a question it drafts your reply. You get one message, like "I've drafted a prep page: what it is, opening pitch and likely questions. Want it in Google Docs?"
 
-- make a prep page in Notion or Google Docs, or in your Library if neither is connected, for an interview, meeting or call
-- draft a reply in Gmail for you to check
+Mazer can:
+
+- write a prep page and put it in Notion or Google Docs, or in your Library if neither is connected
+- draft a reply and save it as a Gmail draft for you to check
 - add an event to Google Calendar
 - add a task in Todoist, or set a reminder
 
-Newsletters, receipts, sign-in codes and bookings are left alone; bookings go to your trips as usual.
+Newsletters, receipts, sign-in codes and bookings are left alone, as are Gmail's Promotions, Social and Forums tabs and Outlook's Other tab. Bookings go to your trips as usual.
 
 <Prompt text="Turn on inbox nudges" />
 
 - Inbox nudges are on **Mazer Pro** and **Elite**, and are off until you turn them on, in chat or in **Settings → Notifications → Inbox nudges**.
 - Anything urgent, like an interview today, arrives straight away. The rest come together in a numbered round-up. **Light** sends one round-up a day at 18:00, **Normal** two at 9:00 and 18:00, and **Busy** three at 9:00, 13:00 and 18:00. Busy is on **Elite**; Elite also checks your inbox more often and handles more email a day than Pro.
 - Nothing arrives between 22:00 and 08:00. If you leave them unanswered for a few days, Mazer sends fewer and tells you.
-- Reply "yes" to one offer, or with numbers like "1 and 3" or "all" to a round-up. Add "in Google Docs" or "in Notion" to choose where it goes.
+- Reply "yes" to one offer, or with numbers like "1 and 3" or "all" to a round-up. Add "in Google Docs" or "in Notion" to choose where it goes. One yes is enough: Mazer puts that exact draft in place without asking again.
 - Say "fewer inbox nudges" or "more inbox nudges" to change how many you get, or "stop these" to turn them off.
 
-Mazer never sends, books or pays anything from an inbox nudge without asking you first.
+### Every evening
+
+At about 17:00 your time, Mazer looks ahead and adds what it finds to the 18:00 round-up:
+
+- **Replies you owe.** Emails from people you write to, three to ten days old, still waiting on you, with your reply drafted. Every day on **Elite**, Mondays on **Pro**.
+- **Meeting prep.** Tomorrow's meetings with people from outside your company get a prep page from the invite, your contacts and your notes from last time. On **Elite** it also uses your past emails with them.
+- **Overdue tasks.** Todoist tasks two or more days overdue. Say yes and they move to tomorrow.
+- **Splitwise.** Balances left unsettled for two weeks, either way. Mazer never pays or settles up for you.
+
+### More apps on Elite
+
+On **Elite**, these apps join your nudges once you connect them in **Settings → Integrations**:
+
+| App | What you get |
+| --- | --- |
+| Calendly | A prep page for each new booking, from what the person told you when they booked. |
+| Slack | Your reply drafted for direct messages. Slack has no drafts, so saying yes sends it. |
+| GitHub, Jira, Linear | An evening note of reviews waiting for you and issues due soon or assigned to you. |
+| Stripe, Razorpay | A polite reminder for each overdue invoice, with the payment link, saved as a Gmail draft. A note when payments fail. |
+| HubSpot, Pipedrive | A note when deals go quiet for two weeks. For a Pipedrive contact, a check-in email saved as a Gmail draft. |
+| YouTube, Instagram | Your reply drafted for new comments on your videos and posts. Replies are public, so saying yes posts it. |
+
+Mazer never sends an email, books or pays from an inbox nudge on its own. A yes sends something straight away only for Slack, YouTube and Instagram replies, and the offer always shows you the exact text first.
 
 ## Approvals
 
