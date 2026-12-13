@@ -1,6 +1,6 @@
 ---
-title: "Mazer and Slack"
-description: "Ask Mazer on the desk for yourself or about the company, have it act after a click, message Mazer in Slack DMs and channels, get approvals there, and how questions on the company are counted."
+title: "Mazer, Slack and Teams"
+description: "Ask Mazer on the desk for yourself or about the company, have it act after a click, message Mazer in Slack and Microsoft Teams chats and channels, get approvals there, and how questions on the company are counted."
 icon: "comments"
 ---
 
@@ -53,8 +53,32 @@ Approvers get each trip and claim waiting for them as a Slack message with **App
 
 <Note>Can't install apps in your Slack? Under **Or post through an incoming webhook**, paste the address of a Slack incoming webhook. The desk then posts in that channel, with no buttons and no messages to Mazer.</Note>
 
+## Mazer in Microsoft Teams
+
+A travel admin connects your company's Microsoft Teams in **Settings → Connections → Microsoft Teams**:
+
+1. Choose **Connect Microsoft Teams**. The desk shows a code, which works for 30 minutes.
+2. Your Teams admin adds the **Mazer AI** app for your organisation: download it from the same page, then in the Teams admin center open **Teams apps → Manage apps → Upload new app**. Your organisation must allow custom apps (**Teams apps → Setup policies → Upload custom apps**).
+3. Add Mazer AI to the team whose channel the desk should post in. In that channel, mention it with the code: `@Mazer AI link 4KQ7-M2XD`. The desk shows **Connected**.
+
+You can also send the code in a chat with Mazer AI. If your staff list already syncs from Microsoft Entra, your Teams connects as soon as Mazer AI is added, with no code. To have the desk post in a channel later, a travel admin mentions **@Mazer AI** there with `post here`. **Stop posting in the channel** and **Disconnect** are on the same page.
+
+People are matched by their Microsoft work email, so each person needs the same address on the desk. One Microsoft Teams organisation connects to one company.
+
+### In a chat with Mazer
+
+Open Mazer AI in Teams and message it as you would in Slack: ask for a work trip, ask about your policy or your trips, or send a photo or PDF of a bill and it becomes an expense. Anything Mazer holds for your yes comes as a card with **Approve** and **Cancel**. The conversation is kept in a **Microsoft Teams** chat in TripMazer.
+
+### In a channel or group chat
+
+Mention **@Mazer AI** and it answers in the thread. As in Slack, it stays in work mode there, because colleagues can read it: anything personal it suggests taking to a chat with Mazer.
+
+### Approvals and the desk's channel
+
+Approvers get each trip and claim waiting for them as a card with **Approve** and **Decline**, and the card shows the outcome once they answer. Event invitations come with **Coming** and **Not coming**. The desk's channel gets the same news as in Slack, such as trips approved and waiting to be booked.
+
 ## Questions on the company
 
-While your company is on its free trial or the Team plan, questions to Mazer in Slack and on the desk don't use the employee's own message allowance: they're on the company, up to 100 a person a day, counted from midnight in your company's time zone. Past that they count against the person's own TripMazer plan, and so do questions on WhatsApp, Telegram and in the app's chat. While the desk is paused, Mazer in Slack only replies that it's paused. See [Plans](/plans).
+While your company is on its free trial or the Team plan, questions to Mazer in Slack, Teams and on the desk don't use the employee's own message allowance: they're on the company, up to 100 a person a day, counted from midnight in your company's time zone. Past that they count against the person's own TripMazer plan, and so do questions on WhatsApp, Telegram and in the app's chat. While the desk is paused, Mazer in Slack or Teams only replies that it's paused. See [Plans](/plans).
 
-When someone's own messages run out in Slack, Mazer tells them when they come back.
+When someone's own messages run out in Slack or Teams, Mazer tells them when they come back.
