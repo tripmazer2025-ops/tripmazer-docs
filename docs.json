@@ -42,8 +42,9 @@
           {
             "group": "Install",
             "pages": [
-              "install/web-and-iphone",
+              "install/iphone",
               "install/android",
+              "install/web-and-iphone",
               "install/whatsapp",
               "install/telegram",
               "install/mazer-live"
