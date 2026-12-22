@@ -41,10 +41,13 @@ More jobs join as they go live.
 
 Every job tool, and `job_status`, answers in one shape: `{ "job_id", "kind", "status", "result", "error" }`. `status` is `queued` or `running` (check again with `job_status` in a minute), `succeeded` (`result` holds what the job made) or `failed` (`error` says why, and nothing was charged). Live jobs also carry what was `charged`.
 
+**Repeated requests are safe.** If an app sends exactly the same request again while the job is still running, or within two minutes of it finishing, it gets the first job back with `"repeated": true`. Nothing is started or charged twice. A job that failed can be sent again straight away.
+
 ## Before an agent runs these
 
 - **Start with a test key.** Test jobs return samples or simulated trips and never charge, so an agent can learn the tools for free. A live key runs real jobs against your credit.
 - **Set a daily spend cap.** Give a live key a [daily spend cap](/api/credit#daily-spend-caps) before an agent uses it; a sign-in sets its own daily limit. Past the cap, new jobs get `402 daily_cap_reached` until midnight UTC.
+- **Browsers.** Calls made from a web page are accepted only from known AI apps, tripmazer.com and your own computer (`localhost`); any other website gets a `403`. Calls from your own server aren't affected.
 - **Limits.** Each key may send up to 120 requests a minute, and each request body must stay under 64 KB.
 - **Three tools act in the real world:**
   - `call_business` places a real phone call to a business, charged by the minute for answered calls. A test key never dials: it returns a sample call.
