@@ -89,6 +89,7 @@
               "features/budget-and-expenses",
               "features/negotiate-for-me",
               "features/group-trips",
+              "features/people",
               "features/mazer-match"
             ]
           },
