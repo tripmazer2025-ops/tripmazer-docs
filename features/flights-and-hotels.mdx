@@ -124,6 +124,16 @@ Name the flight or hotel and who's going. Mazer finds it, fills in the traveller
 - **Seats and bags**: if you've told Mazer your usual seat or bag, it adds them when the airline sells them, and lists what they cost. A seat that costs a lot is left off for you to decide.
 - **Hotel requests**, like a late check-in or a high floor, go to the hotel with the booking. The hotel decides, so they aren't guaranteed.
 
+### A whole trip in one ask
+
+<Prompt text="Book [Goa], [10 to 13 January], under [₹40,000] for me and [Mom]." />
+
+Mazer finds flights there and back and a hotel you can cancel for free, and holds all three with a payment link for each. It flies you from your home airport unless you name another.
+
+- **Over your budget**: Mazer holds nothing, shows the best total it found, and asks whether to hold it anyway or try other dates.
+- **Pay for the flights first.** They're separate bookings, and the hotel can still be cancelled if a flight falls through.
+- **If one part can't be held**, Mazer says which.
+
 ### If you don't finish paying
 
 After the hold ends, open the checkout again and tap **Hold it again** for the same fare or room at today's price. If it's gone, Mazer says so and doesn't swap in something else.
@@ -155,7 +165,7 @@ Mazer also sends one message about an unfinished booking, a few hours later and 
 
 - **Bookings** on the trip shows every flight, hotel and activity, including ones [imported from email](/features/importing-bookings).
 - **Free cancellation reminders**: on WhatsApp and Telegram, Mazer reminds you 3 days before a hotel's free cancellation ends.
-- **Cheaper rooms**: if a refundable room you booked with us gets cheaper, it's flagged on **Bookings** for one-tap rebooking.
+- **Cheaper rooms**: if a refundable room you booked with us gets cheaper on the same terms, it's flagged on **Bookings**. Tap to rebook there, or tell Mazer "rebook my hotel".
 - **Changes**: see [Changing a booking](/features/changing-bookings).
 
 ## Watching prices
@@ -163,6 +173,12 @@ Mazer also sends one message about an unfinished booking, a few hours later and 
 Ask Mazer to watch a fare and it tells you only when the price drops below what you set. Flight price watches are on Pro (10 routes) and Elite (unlimited).
 
 <Prompt title="Watch a fare" text="Watch fares from [BLR] to [DPS] for [December] and tell me if they drop below [₹18,000]." />
+
+To have the fare ready to pay when it gets there, ask Mazer to book it at your price:
+
+<Prompt title="Book at your price" text="Book a flight from [Kochi] to [Goa] on [10 January] for me and [Mom] if it drops below [₹6,000]." />
+
+When a seat reaches that price, Mazer holds the fare for the people you named and sends you the link to pay. The hold lasts 30 minutes. If the cheapest fare for everyone costs more than you said, the message tells you before you pay. Holding the fare is on Pro and Elite. On Free, Mazer watches the fare once a day and tells you when it gets there.
 
 On Elite, the **Price Calendar** ([tripmazer.com/tools/price-calendar](https://tripmazer.com/tools/price-calendar)) shows a route's fares for every day of the month, so the cheapest days stand out.
 
@@ -172,6 +188,8 @@ On Elite, the **Price Calendar** ([tripmazer.com/tools/price-calendar](https://t
 
 <Prompt text="Cancel my [Rove Downtown] booking." />
 
-For a hotel, Mazer shows the exact booking, what you'd get back and any fee, and cancels only after you say yes. If the terms change before you answer, it doesn't cancel and tells you the new ones. A hotel you booked somewhere else is only marked cancelled in TripMazer, so cancel it with that site too.
+<Prompt text="Cancel my [Delhi] flight." />
+
+Mazer shows the exact booking, what you'd get back and any fee, and cancels only after you say yes. If the refund gets smaller before you answer, it doesn't cancel and tells you the new terms. If it can't read what an airline would refund, it won't set up the cancellation. A cancelled ticket can't be restored. A hotel you booked somewhere else is only marked cancelled in TripMazer, so cancel it with that site too.
 
 Each fare and room shows its cancellation terms before you book. TripMazer can't override a non-refundable fare or rate. Hotel refunds come from the hotel provider, usually within 7–10 business days. See the [cancellation and refunds policy](https://tripmazer.com/legal/cancellation-refunds).
