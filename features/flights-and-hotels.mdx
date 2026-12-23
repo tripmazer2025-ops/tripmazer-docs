@@ -7,7 +7,7 @@ icon: "plane"
 import { Prompt } from "/snippets/prompt.jsx";
 import { AppShot } from "/snippets/app-shot.jsx";
 
-Flights and hotels book inside TripMazer. Mazer searches, compares and explains; **Book** on a flight or hotel card opens our checkout, where you add travellers and extras and pay. Mazer never pays on its own.
+Flights and hotels book inside TripMazer. Mazer searches, compares and explains; **Book** on a flight or hotel card opens our checkout, where you add travellers and extras and pay. You can also [ask Mazer to set the booking up](#ask-mazer-to-book), so all that's left is to pay. Mazer never pays on its own.
 
 ## Searching
 
@@ -103,6 +103,28 @@ These checks are free on every plan, with no daily limit:
 
 <Prompt text="Is [Stripe] hiring product managers in [Bengaluru]?" />
 
+## Ask Mazer to book
+
+Name the flight or hotel and who's going. Mazer finds it, fills in the travellers, holds it and gives you a link that opens at payment. It works on the web, WhatsApp and Telegram.
+
+<Prompt title="A flight" text="Book the [7 am IndiGo] from [Kochi] to [Mumbai] on [5 February] for me and [Mom]." />
+
+<Prompt title="A hotel" text="Book [Rove Downtown Dubai] for me, [10 to 12 February], late check-in." />
+
+- **You see everything first**: the flight or room, the travellers, the total for everyone and the cancellation terms. The hold is free and lasts 30 minutes, and nothing is booked until you pay.
+- **If the price went up** since you saw it, Mazer says so before you pay.
+- **Travellers** come from your saved travel details. For anyone else, Mazer asks for what's missing or leaves it for you to fill in at checkout. To save someone, choose **Save their details for next time** under their details in a flight checkout. **Remove saved details** deletes them. Passport numbers are stored encrypted.
+- **Seats and bags**: if you've told Mazer your usual seat or bag, it adds them when the airline sells them, and lists what they cost. A seat that costs a lot is left off for you to decide.
+- **Hotel requests**, like a late check-in or a high floor, go to the hotel with the booking. The hotel decides, so they aren't guaranteed.
+
+### If you don't finish paying
+
+After the hold ends, open the checkout again and tap **Hold it again** for the same fare or room at today's price. If it's gone, Mazer says so and doesn't swap in something else.
+
+Mazer also sends one message about an unfinished booking, a few hours later and during the day, with the price now. It stays quiet if you've booked since or it's no longer available. To turn this off:
+
+<Prompt text="Stop reminding me about bookings I haven't finished." />
+
 ## Checkout
 
 <AppShot src="/images/app/hotel.webp" alt="A hotel card in chat: Ryokan Kiyomizu in Kyoto, three nights, free cancellation until 28 March, breakfast included, marked Booked" width={380} caption="A hotel card after booking." />
@@ -140,5 +162,9 @@ On Elite, the **Price Calendar** ([tripmazer.com/tools/price-calendar](https://t
 <AppShot src="/images/app/price-calendar.webp" alt="The Price Calendar for Bengaluru to Tokyo in January 2027, with each day's fare and the lowest days highlighted" width={620} caption="Bengaluru to Tokyo, January 2027." />
 
 ## Cancellations and refunds
+
+<Prompt text="Cancel my [Rove Downtown] booking." />
+
+For a hotel, Mazer shows the exact booking, what you'd get back and any fee, and cancels only after you say yes. If the terms change before you answer, it doesn't cancel and tells you the new ones. A hotel you booked somewhere else is only marked cancelled in TripMazer, so cancel it with that site too.
 
 Each fare and room shows its cancellation terms before you book. TripMazer can't override a non-refundable fare or rate. Hotel refunds come from the hotel provider, usually within 7–10 business days. See the [cancellation and refunds policy](https://tripmazer.com/legal/cancellation-refunds).
