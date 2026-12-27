@@ -6,7 +6,7 @@ icon: "plug"
 
 import { Prompt } from "/snippets/prompt.jsx";
 
-Connect apps in **Settings → Integrations**. Mazer can then search, open and read in them, and act in them once you approve, usually in a single reply.
+Connect apps in **Settings → Integrations**. Mazer can then search, open and read in them, and act in them once you approve, usually in a single reply. Notes you ask it to [save in your own Notion or Google Docs](#save-to-your-notion-or-google-docs) are the exception: those are saved straight away.
 
 ## Available apps
 
@@ -16,13 +16,30 @@ Connect apps in **Settings → Integrations**. Mazer can then search, open and r
 | **Gmail** | Find and read emails, draft replies, [auto-import bookings](/features/importing-bookings) (Pro) |
 | **Google Drive** | Find files and folders, read documents, import a file into a trip's Docs, export trip files |
 | **Google Docs** and **Sheets** | Read, create and update documents and spreadsheets |
-| **Notion** | Read and create pages |
+| **Notion** | Read and create pages, add to a page or a table |
 | **Todoist** | Read, create, update and complete tasks |
 | **Canva** | Make designs |
 | **Zoom** | Meetings, recordings and summaries |
 | **Splitwise** | Share group expenses |
 | **LinkedIn** | Read your profile and posts, draft and publish posts, comment on a linked post |
 | **X**, **Reddit**, **YouTube**, **Instagram** | Read posts and profiles, and publish where the app allows |
+
+## Save to your Notion or Google Docs
+
+Ask, and it's saved. The reply ends with a link to the page, so you can check it or change it.
+
+<Prompt text="Save this plan to my Notion" />
+
+<Prompt text="Add sunscreen to my [Kerala packing] page in Notion" />
+
+This covers a new page or doc of your own, more text on a page you name, and up to five rows in a table you name. Mazer shows you a card first when:
+
+- you ask to see it before it's saved, or say "draft it first"
+- the page is public, or it's a Google Doc you've shared with someone
+- a routine, an errand or a group chat does the saving
+- it would delete something or clear a cell
+
+In a shared Notion workspace, a new page can be visible to the people you work with, depending on your workspace's settings. Mazer can't share a page with anyone for you: use **Share** in Notion or Google Docs.
 
 ## Outlook and other email
 
