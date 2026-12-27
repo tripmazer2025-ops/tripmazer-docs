@@ -173,6 +173,7 @@
           {
             "group": "Your assistant",
             "pages": [
+              "agencies/what-your-assistant-knows",
               "agencies/assistant-jobs",
               "agencies/copilot"
             ]
