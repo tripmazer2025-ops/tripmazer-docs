@@ -6,7 +6,7 @@ icon: "plug"
 
 import { Prompt } from "/snippets/prompt.jsx";
 
-Connect apps in **Settings → Integrations** first. Mazer reads from them freely; anything that creates, sends, publishes or deletes shows you what it will do and waits for your approval.
+Connect apps in **Settings → Integrations** first. Mazer reads from them freely; anything that creates, sends, publishes or deletes shows you what it will do and waits for your approval. [Small things you can undo](/features/connected-apps#small-things-run-straight-away) are done when you ask, with an **Undo** button.
 
 ## Google Calendar and Gmail
 
@@ -16,6 +16,10 @@ Connect apps in **Settings → Integrations** first. Mazer reads from them freel
   title="Find bookings in Gmail"
   text="Which travel bookings are in my Gmail for [December]?"
 />
+
+<Prompt title="Add an event" text="Add [dinner with Maya] to my calendar [tomorrow at 7 pm]." />
+
+<Prompt title="Tidy an email" text="Archive the [Swiggy receipt] email." />
 
 <Prompt title="Undo an import" text="Undo the last thing you imported from Gmail." />
 

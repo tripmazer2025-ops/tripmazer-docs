@@ -6,7 +6,7 @@ icon: "plug"
 
 import { Prompt } from "/snippets/prompt.jsx";
 
-Connect apps in **Settings → Integrations**. Mazer can then search, open and read in them, and act in them once you approve, usually in a single reply. Notes you ask it to [save in your own Notion or Google Docs](#save-to-your-notion-or-google-docs) are the exception: those are saved straight away.
+Connect apps in **Settings → Integrations**. Mazer can then search, open and read in them, and act in them once you approve, usually in a single reply. Notes you ask it to [save in your own Notion or Google Docs](#save-to-your-notion-or-google-docs) are saved straight away, and [small things you can undo](#small-things-run-straight-away) are done straight away with an **Undo** button.
 
 ## Available apps
 
@@ -145,13 +145,50 @@ To set your rates for brand pitches, turn on inbox nudges and fill in **Your rat
 
 ## Approvals
 
-Nothing is sent, added, changed or removed in a connected app without your approval:
+Mazer asks before it sends, adds, changes or removes anything in a connected app, apart from the [small things](#small-things-run-straight-away) below:
 
 - **Web**: a one-tap approval, or "send it" for a saved draft
 - **WhatsApp and Telegram**: a **Confirm** button
 - **Mazer Live**: Mazer reads it back and waits for a clear "yes"
 
 Publishing and deleting posts always go through their own step-by-step confirmation, and are never done by a schedule or routine on its own.
+
+### Small things run straight away
+
+In web chat, WhatsApp and Telegram, Mazer does these as soon as you ask, and puts an **Undo** button under its reply:
+
+- **Google Calendar**: add an event to your own calendar, with no guests
+- **Gmail**: archive, star, label or mark as read an email you name, or one Mazer just showed you
+
+<Prompt text="Add dinner with [Maya] to my calendar tomorrow at 7 pm." />
+
+Undo works for 7 days. Everywhere else, including Mazer Live, these ask first. Mazer also asks first when:
+
+- **Someone else would hear about it**, such as an event with guests.
+- **It isn't clear you asked for it.** "Should I archive this?" is a question, so nothing is archived.
+- **The idea came from an email or a web page**, not from you.
+
+### Stop being asked about the same thing
+
+Once you've approved the same thing three times, Mazer asks whether to stop checking with you. Tap **Don't ask again** or **Keep asking**. It can offer this for:
+
+- emails to the same person
+- saving drafts in your Gmail
+- adding events to your Google Calendar, on your own or with the same guests
+- adding rows to the same tab of a Google Sheet
+- adding tasks to your Todoist
+
+Mazer still acts only when you ask it to. A new person, another sheet or an email with an attachment asks as before, and so does anything you ask for in a message where Mazer has to read an email or a web page first. An email can't be unsent, so it has no **Undo**.
+
+"Don't ask again" lasts six months. Posting, deleting, booking, paying and calling always ask.
+
+### Choose when Mazer asks
+
+Go to **Settings → Agent Tasks → When Mazer asks first** to:
+
+- turn on **Always ask me first**, so everything asks, even small things
+- see what Mazer no longer asks about, and tap **Ask me again** to change it
+- undo what Mazer did in the last 7 days
 
 <Prompt text="Find [Rohan]'s email about the visa and draft a reply." />
 
