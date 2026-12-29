@@ -147,9 +147,11 @@ To set your rates for brand pitches, turn on inbox nudges and fill in **Your rat
 
 Mazer asks before it sends, adds, changes or removes anything in a connected app, apart from the [small things](#small-things-run-straight-away) below:
 
-- **Web**: a one-tap approval, or "send it" for a saved draft
-- **WhatsApp and Telegram**: a **Confirm** button
+- **Web**: a card that shows exactly what will be sent, added or changed, or "send it" for a saved draft
+- **WhatsApp and Telegram**: a message with a **Confirm** button
 - **Mazer Live**: Mazer reads it back and waits for a clear "yes"
+
+To fix the wording first, choose the pencil on the card on the web. You can change the text of an email, a post, a comment or a note, and the name, place and time of an event. You can't change who it goes to there: ask Mazer for that. On Telegram or WhatsApp, tell Mazer what to change.
 
 Publishing and deleting posts always go through their own step-by-step confirmation, and are never done by a schedule or routine on its own.
 
@@ -170,17 +172,24 @@ Undo works for 7 days. Everywhere else, including Mazer Live, these ask first. M
 
 ### Stop being asked about the same thing
 
-Once you've approved the same thing three times, Mazer asks whether to stop checking with you. Tap **Don't ask again** or **Keep asking**. It can offer this for:
+When an approval shows **Always allow**, you can stop being asked about that one thing. The line under it says exactly what you're allowing, such as "When I ask you to email maya@example.com".
+
+- **Web**: turn on **Always allow**, then approve.
+- **Telegram and WhatsApp**: tap **Always allow**. It approves this one too. On WhatsApp, an email that also offers your other addresses has no room for the button, so Mazer asks after your third approval instead.
+
+You can allow:
 
 - emails to the same person
 - saving drafts in your Gmail
 - adding events to your Google Calendar, on your own or with the same guests
 - adding rows to the same tab of a Google Sheet
+- adding to the same Notion page
 - adding tasks to your Todoist
+- small, private changes on a [server you connected](#bring-your-own-mcp-server), such as adding a card to one Trello list or playing music on Spotify
 
 Mazer still acts only when you ask it to. A new person, another sheet or an email with an attachment asks as before, and so does anything you ask for in a message where Mazer has to read an email or a web page first. An email can't be unsent, so it has no **Undo**.
 
-"Don't ask again" lasts six months. Posting, deleting, booking, paying and calling always ask.
+"Always allow" lasts six months. Posting, deleting, booking, paying and calling always ask, and their cards don't show it.
 
 ### Choose when Mazer asks
 
@@ -236,7 +245,7 @@ If you use a tool that has an MCP server, such as Linear, you can connect it you
   </Step>
 </Steps>
 
-Mazer can then read from the server's tools once you approve them. Anything that changes data asks first.
+Mazer can then read from the server's tools once you approve them. Anything that changes data asks first, and [small, private changes](#stop-being-asked-about-the-same-thing) can show **Always allow**.
 
 <Warning>MCP servers aren't built or reviewed by TripMazer. Connect only servers you trust, and remember they can do only what their own tools allow.</Warning>
 
