@@ -118,6 +118,10 @@ Numbers from a booking have a few extra limits, so the calling line stays truste
 - Your account has topped up at least once (`needs_top_up` otherwise). Numbers from Google Maps and websites work on the free credit.
 - The same number at most 3 times a week (`number_call_limit`), and 10 such calls a day, raised to 50 once your account has a clean record (`daily_call_limit`).
 
+## Calls on the free credit
+
+Until your account has topped up once, it can place 5 calls in any 24 hours, whether or not they're answered. Past that, the job fails with `daily_call_limit` before anything is dialled, and nothing is charged. Your first top-up lifts the limit.
+
 ## Wrong numbers
 
 If the person says it's the wrong number, or knows of no such booking, Mazer apologises and hangs up. The job finishes with `status: "wrong_number"`, nothing is charged, and your account won't call that number again. A number reported wrong by two different accounts isn't called by anyone.

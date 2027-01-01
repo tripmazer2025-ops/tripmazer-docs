@@ -6,7 +6,7 @@ icon: "wallet"
 
 The Mazer API is pay as you go. There's no subscription or minimum: you add credit, and each finished live job is taken from it. `GET /v1/prices` and the console's **Jobs** page show each job's price in your currency.
 
-- **New accounts** start with free credit, once per person.
+- **New accounts** start with free credit, once per person. Until the first top-up, [calls to businesses](/api/call-a-business#calls-on-the-free-credit) are limited to 5 in any 24 hours.
 - **Test keys** never use credit.
 - **A live job** holds its price when it starts and is charged when it finishes. A job that fails releases the hold and costs nothing.
 - **At zero**, new live jobs answer `402 insufficient_balance`. Test keys keep working.
