@@ -1,13 +1,13 @@
 ---
 title: "Booking flights and hotels"
-description: "Search real fares and rooms with Mazer, then book them in TripMazer's own checkout."
+description: "Search real fares and rooms with Mazer, then book them from the card."
 icon: "plane"
 ---
 
 import { Prompt } from "/snippets/prompt.jsx";
 import { AppShot } from "/snippets/app-shot.jsx";
 
-Flights and hotels book inside TripMazer. Mazer searches, compares and explains; **Book** on a flight or hotel card opens our checkout, where you add travellers and extras and pay. You can also [ask Mazer to set the booking up](#ask-mazer-to-book), so all that's left is to pay. Mazer never pays on its own.
+Flights and hotels book inside TripMazer. Mazer searches, compares and explains; **Book** on a flight or hotel card opens our checkout, where you add travellers and extras and pay. Some flights are paid [on Jinko's page](#fares-paid-with-jinko) instead. You can also [ask Mazer to set the booking up](#ask-mazer-to-book), so all that's left is to pay. Mazer never pays on its own.
 
 ## Searching
 
@@ -156,7 +156,7 @@ Name the flight or hotel and who's going. Mazer finds it, fills in the traveller
 
 <Prompt title="A hotel" text="Book [Rove Downtown Dubai] for me, [10 to 12 February], late check-in." />
 
-- **You see everything first**: the flight or room, the travellers, the total for everyone and the cancellation terms. The hold is free and lasts 30 minutes, and nothing is booked until you pay.
+- **You see everything first**: the flight or room, the travellers, the total for everyone and the cancellation terms. The hold is free and lasts 30 minutes, and nothing is booked until you pay. Fares paid [on Jinko's page](#fares-paid-with-jinko) aren't held.
 - **If the price went up** since you saw it, Mazer says so before you pay.
 - **Travellers** come from your saved travel details. For anyone else, Mazer asks for what's missing or leaves it for you to fill in at checkout. To save someone, choose **Save their details for next time** under their details in a flight checkout. **Remove saved details** deletes them. Passport numbers are stored encrypted.
 - **Seats and bags**: if you've told Mazer your usual seat or bag, it adds them when the airline sells them, and lists what they cost. A seat that costs a lot is left off for you to decide.
@@ -198,6 +198,16 @@ Mazer also sends one message about an unfinished booking, a few hours later and 
     Pay in the checkout. Your booking appears on the trip's **Bookings** screen with its confirmation.
   </Step>
 </Steps>
+
+## Fares paid with Jinko
+
+Some flights, mostly long-haul, come from our partner Jinko, a licensed travel agent. **Book** opens Jinko's secure payment page instead of our checkout. On the website, the card tells you first.
+
+- **The price isn't held.** Jinko checks it again when you pay. If it has gone up, you aren't charged.
+- **Seats**: if the airline offers a seat map, choose seats on Jinko's page before you pay.
+- **Bags**: the page shows what the fare includes. You can't add an extra bag there, so check with the airline if you need one.
+- **One fare per flight**: you get the cheapest fare, without other fare types to choose from.
+- **After you pay**, the flight is added to **Bookings** and we email your confirmation, as with any other booking. Jinko is the seller for your payment.
 
 ## After you book
 
