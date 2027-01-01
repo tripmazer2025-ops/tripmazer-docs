@@ -120,7 +120,11 @@ Numbers from a booking have a few extra limits, so the calling line stays truste
 
 ## Calls on the free credit
 
-Until your account has topped up once, it can place 5 calls in any 24 hours, whether or not they're answered. Past that, the job fails with `daily_call_limit` before anything is dialled, and nothing is charged. Your first top-up lifts the limit.
+Until your account has topped up once, it can place 5 calls in any 24 hours, whether or not they're answered. Past that, the job fails with `daily_call_limit` before anything is dialled, and nothing is charged.
+
+Accounts on the free credit also share a daily number of calls. On a busy day those can run out before your own 5 do; the job then fails with `daily_call_limit` too, and nothing is charged.
+
+Your first top-up lifts both limits.
 
 ## Wrong numbers
 
